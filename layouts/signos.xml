@@ -1,0 +1,75 @@
+<?xml version="1.0"?>
+<signos>
+  <signo>
+    <dataInicio>21/03</dataInicio>
+    <dataFim>20/04</dataFim>
+    <signoNome>Áries</signoNome>
+    <descricao>Corajoso, impulsivo, líder e competitivo. Os arianos são pioneiros, cheios de energia e sempre prontos para enfrentar desafios.</descricao>
+  </signo>
+  <signo>
+    <dataInicio>21/04</dataInicio>
+    <dataFim>21/05</dataFim>
+    <signoNome>Touro</signoNome>
+    <descricao>Teimoso, confiável, paciente e sensual. Os taurinos valorizam a estabilidade, o conforto e têm um forte senso de lealdade.</descricao>
+  </signo>
+  <signo>
+    <dataInicio>22/05</dataInicio>
+    <dataFim>21/06</dataFim>
+    <signoNome>Gêmeos</signoNome>
+    <descricao>Comunicativo, versátil, curioso e inconstante. Os geminianos são adaptáveis, inteligentes e gostam de socializar e aprender.</descricao>
+  </signo>
+  <signo>
+    <dataInicio>22/06</dataInicio>
+    <dataFim>22/07</dataFim>
+    <signoNome>Câncer</signoNome>
+    <descricao>Emocional, protetor, intuitivo e sensível. Os cancerianos são carinhosos, leais e têm uma forte conexão com a família e o lar.</descricao>
+  </signo>
+  <signo>
+    <dataInicio>23/07</dataInicio>
+    <dataFim>23/08</dataFim>
+    <signoNome>Leão</signoNome>
+    <descricao>Confiante, dramático, generoso e vaidoso. Os leoninos são líderes naturais, criativos e gostam de ser o centro das atenções.</descricao>
+  </signo>
+  <signo>
+    <dataInicio>24/08</dataInicio>
+    <dataFim>23/09</dataFim>
+    <signoNome>Virgem</signoNome>
+    <descricao>Perfeccionista, prático, crítico e trabalhador. Os virginianos são meticulosos, analíticos e dedicados ao trabalho e à saúde.</descricao>
+  </signo>
+  <signo>
+    <dataInicio>24/09</dataInicio>
+    <dataFim>23/10</dataFim>
+    <signoNome>Libra</signoNome>
+    <descricao>Diplomático, justo, indeciso e charmoso. Os librianos buscam harmonia, equilíbrio e são sociáveis e amantes da beleza.</descricao>
+  </signo>
+  <signo>
+    <dataInicio>24/10</dataInicio>
+    <dataFim>22/11</dataFim>
+    <signoNome>Escorpião</signoNome>
+    <descricao>Intenso, misterioso, apaixonado e vingativo. Os escorpianos são determinados, profundos e têm uma força interior poderosa.</descricao>
+  </signo>
+  <signo>
+    <dataInicio>23/11</dataInicio>
+    <dataFim>21/12</dataFim>
+    <signoNome>Sagitário</signoNome>
+    <descricao>Aventureiro, otimista, honesto e imprudente. Os sagitarianos são exploradores, filosóficos e gostam de liberdade e viagens.</descricao>
+  </signo>
+  <signo>
+    <dataInicio>22/12</dataInicio>
+    <dataFim>20/01</dataFim>
+    <signoNome>Capricórnio</signoNome>
+    <descricao>Ambicioso, disciplinado, responsável e pessimista. Os capricornianos são trabalhadores, práticos e focados em metas de longo prazo.</descricao>
+  </signo>
+  <signo>
+    <dataInicio>21/01</dataInicio>
+    <dataFim>19/02</dataFim>
+    <signoNome>Aquário</signoNome>
+    <descricao>Inovador, independente, humanitário e distante. Os aquarianos são progressistas, criativos e valorizam a liberdade e a justiça.</descricao>
+  </signo>
+  <signo>
+    <dataInicio>20/02</dataInicio>
+    <dataFim>20/03</dataFim>
+    <signoNome>Peixes</signoNome>
+    <descricao>Compassivo, artístico, sonhador e escapista. Os piscianos são empáticos, criativos e têm uma conexão profunda com o mundo espiritual.</descricao>
+  </signo>
+</signos>
