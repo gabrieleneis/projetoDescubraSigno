@@ -4,7 +4,7 @@
 $data_nascimento = $_POST['data_nascimento'];
 $signos = simplexml_load_file("signos.xml");
 
-// Função para verificar se a data está no intervalo
+// Função para verificar se a data está no range
 function isDateInRange($birthDate, $startDate, $endDate) {
     $birth = DateTime::createFromFormat('Y-m-d', $birthDate);
     $start = DateTime::createFromFormat('d/m', $startDate);
@@ -14,9 +14,9 @@ function isDateInRange($birthDate, $startDate, $endDate) {
     $start->setDate($birth->format('Y'), $start->format('m'), $start->format('d'));
     $end->setDate($birth->format('Y'), $end->format('m'), $end->format('d'));
 
-    // Tratar o intervalo que cruza o ano, como Capricórnio
+    // Tratar o range que pula o ano
     if ($start > $end) {
-        // Se início for maior que fim, então cruza para o próximo ano
+        // Se início > fim, pula para o próximo ano
         $end->modify('+1 year');
         if ($birth >= $start || $birth <= $end->modify('-1 year')) {
             return true;
