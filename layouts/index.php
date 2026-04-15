@@ -6,7 +6,7 @@
             <form id="signo-form" method="POST" action="show_zodiac_sign.php" class="form-panel">
                 <div class="mb-3">
                     <label for="data_nascimento" class="form-label">Data de nascimento</label>
-                    <input type="date" class="form-control" id="data_nascimento" name="data_nascimento" placeholder="Selecione ou digite DD/MM/YYYY" required>
+                    <input type="date" class="form-control" id="data_nascimento" name="data_nascimento" placeholder="Selecione ou digite a data>
                 </div>
                 <button type="submit" class="btn btn-primary btn-submit">Descobrir</button>
             </form>
@@ -14,3 +14,4 @@
     </div>
 </body>
 </html>
+
